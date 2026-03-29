@@ -1,0 +1,17 @@
+# Secret keys - NEVER push this
+.env
+
+# Virtual environment - too large to push
+venv/
+
+# Python junk files
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
